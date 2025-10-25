@@ -1,0 +1,24 @@
+{
+    "name": "santi/tarea-tema-5",
+    "require": {
+        "philo/laravel-blade": "3.1",
+        "milon/barcode": "6.0",
+        "fzaninotto/faker": "^1.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Santi\\TareaTema5\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Santiago",
+            "email": "santiexposito11111@gmail.com"
+        }
+    ],
+    "config": {
+        "allow-plugins": {
+            "kylekatarnls/update-helper": true
+        }
+    }
+}
